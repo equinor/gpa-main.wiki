@@ -22,7 +22,7 @@ Create a radixconfig.yaml: https://www.radix.equinor.com/docs/reference-radix-co
 
 We are using environment variables to configure the application. This is done by use of secrets in [radixconfig.yaml](https://github.com/equinor/neqsimweb2/blob/master/radixconfig.yaml). After triggering first build in radix we can enter these values in the radix console.
 
-As this configuration is per environment, we configure database setting here so that we can use different databases for dev, test and prod environments.
+As this configuration is per environment, we configure database settings here so that we can use different databases for dev, test and prod environments.
 
 ## External resources (postgres in our case)
 
